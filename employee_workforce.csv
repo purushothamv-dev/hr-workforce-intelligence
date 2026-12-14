@@ -1,0 +1,801 @@
+employee_id,age,department,job_role,years_at_company,monthly_salary_inr,job_satisfaction,overtime,years_since_promotion,commute_minutes,performance_rating,attrition
+EMP-0001,49,Marketing,Marketing Analyst,11.8,122467,2.0,Yes,5,25,5,No
+EMP-0002,38,Engineering,QA Engineer,1.4,127900,2.7,Yes,3,34,4,No
+EMP-0003,58,Engineering,QA Engineer,9.3,32383,1.6,Yes,3,37,3,No
+EMP-0004,21,Finance,Accountant,0.8,143954,4.7,No,8,59,2,No
+EMP-0005,26,Finance,Financial Analyst,3.6,46135,3.3,No,8,13,4,No
+EMP-0006,48,Operations,Project Coordinator,16.4,91118,1.7,Yes,3,7,3,No
+EMP-0007,45,Sales,Sales Executive,6.7,135179,4.1,No,7,32,4,No
+EMP-0008,57,Engineering,Data Analyst,6.6,82171,4.3,Yes,1,4,4,No
+EMP-0009,25,Engineering,Software Engineer,2.6,62987,3.5,No,2,44,3,No
+EMP-0010,44,Engineering,QA Engineer,10.4,31341,3.6,Yes,8,42,5,Yes
+EMP-0011,45,Sales,Sales Executive,11.9,47476,3.3,No,1,39,5,No
+EMP-0012,53,Sales,Sales Executive,9.3,57227,3.2,No,5,51,4,No
+EMP-0013,23,Operations,Operations Associate,1.7,82184,2.9,No,0,49,4,No
+EMP-0014,51,Sales,Account Manager,4.6,44552,2.9,Yes,0,34,3,No
+EMP-0015,51,Sales,Account Manager,4.9,29357,2.3,Yes,1,18,4,Yes
+EMP-0016,34,Operations,Project Coordinator,8.4,77538,4.5,No,5,25,3,Yes
+EMP-0017,53,HR,HR Executive,11.7,142330,2.6,Yes,1,50,2,Yes
+EMP-0018,49,HR,HR Executive,12.5,100608,2.4,No,4,36,4,No
+EMP-0019,46,Finance,Accountant,8.8,44793,3.9,Yes,2,22,2,No
+EMP-0020,39,Marketing,Marketing Analyst,1.1,112497,2.5,No,0,33,3,No
+EMP-0021,57,HR,HR Executive,5.1,140745,4.4,Yes,0,5,2,Yes
+EMP-0022,32,Sales,Sales Executive,11.1,74554,4.1,Yes,1,6,3,No
+EMP-0023,35,HR,HR Executive,4.4,69969,2.6,Yes,8,1,2,No
+EMP-0024,56,Operations,Project Coordinator,7.3,115023,3.7,Yes,7,7,5,No
+EMP-0025,58,Marketing,Marketing Analyst,8.2,70801,3.8,No,6,42,2,No
+EMP-0026,46,HR,HR Executive,9.1,28018,4.7,No,5,32,5,No
+EMP-0027,46,Operations,Project Coordinator,15.7,132194,4.4,No,8,52,2,No
+EMP-0028,45,Marketing,Content Specialist,0.6,60146,4.0,No,6,44,4,No
+EMP-0029,31,Finance,Financial Analyst,8.0,63932,2.8,Yes,4,13,3,No
+EMP-0030,33,Marketing,Marketing Analyst,11.2,65921,3.6,Yes,4,58,4,Yes
+EMP-0031,48,Engineering,Software Engineer,8.9,127130,3.6,Yes,2,52,3,No
+EMP-0032,35,Finance,Accountant,0.8,58116,2.9,No,7,38,3,No
+EMP-0033,46,HR,HR Executive,7.0,113593,2.1,No,1,53,2,No
+EMP-0034,30,Finance,Financial Analyst,1.4,32323,4.9,Yes,4,40,3,No
+EMP-0035,33,Finance,Financial Analyst,6.7,143545,1.8,No,1,6,3,No
+EMP-0036,29,Finance,Financial Analyst,2.6,91257,3.3,Yes,0,25,4,No
+EMP-0037,28,Marketing,Marketing Analyst,6.6,58511,2.0,Yes,5,36,5,No
+EMP-0038,47,Marketing,Content Specialist,15.8,43814,1.7,Yes,0,29,3,No
+EMP-0039,22,Operations,Project Coordinator,1.4,129394,4.6,Yes,8,49,3,No
+EMP-0040,31,Marketing,Content Specialist,8.5,120650,4.2,Yes,2,5,2,No
+EMP-0041,26,Marketing,Content Specialist,1.2,97280,4.8,Yes,4,21,3,No
+EMP-0042,59,HR,Recruiter,10.7,42372,3.9,No,0,57,4,No
+EMP-0043,51,Engineering,Software Engineer,8.4,30369,2.5,Yes,5,44,2,Yes
+EMP-0044,59,Marketing,Content Specialist,2.8,37902,4.6,Yes,1,24,4,No
+EMP-0045,34,Finance,Accountant,9.4,80048,4.6,Yes,4,39,3,No
+EMP-0046,26,Engineering,QA Engineer,5.5,46490,1.9,No,3,15,2,No
+EMP-0047,58,HR,HR Executive,12.6,62955,2.8,Yes,0,22,2,No
+EMP-0048,37,Sales,Sales Executive,0.4,119367,4.6,Yes,1,46,5,No
+EMP-0049,30,Engineering,QA Engineer,2.7,67759,3.7,Yes,4,1,5,Yes
+EMP-0050,38,HR,Recruiter,3.0,122469,2.0,Yes,2,41,2,No
+EMP-0051,55,Sales,Account Manager,16.0,141031,3.1,Yes,8,56,2,Yes
+EMP-0052,36,HR,Recruiter,13.4,128703,2.6,No,0,11,3,No
+EMP-0053,36,Sales,Sales Executive,13.7,114908,2.2,No,0,38,4,No
+EMP-0054,44,HR,Recruiter,0.6,70222,2.1,Yes,3,1,4,No
+EMP-0055,43,Engineering,Software Engineer,12.6,108719,1.9,Yes,8,11,2,No
+EMP-0056,28,HR,Recruiter,0.3,47370,4.5,Yes,3,41,4,No
+EMP-0057,45,Sales,Account Manager,10.2,43307,4.2,Yes,0,41,5,No
+EMP-0058,48,Marketing,Content Specialist,0.8,75791,2.9,No,3,22,5,No
+EMP-0059,30,Sales,Sales Executive,4.3,56810,2.9,Yes,1,4,3,No
+EMP-0060,53,Marketing,Marketing Analyst,9.4,65362,2.2,No,3,41,4,No
+EMP-0061,39,Engineering,QA Engineer,9.8,81480,4.0,No,4,10,3,No
+EMP-0062,33,Operations,Project Coordinator,12.6,41422,2.4,No,1,3,5,No
+EMP-0063,54,HR,HR Executive,13.2,136075,4.2,Yes,7,36,5,No
+EMP-0064,58,Marketing,Marketing Analyst,11.8,49979,2.4,Yes,6,48,5,No
+EMP-0065,39,Operations,Operations Associate,0.7,90635,3.9,No,3,44,5,No
+EMP-0066,26,Sales,Account Manager,3.5,69151,3.5,Yes,7,5,4,No
+EMP-0067,41,Sales,Sales Executive,5.7,106897,3.9,No,0,2,5,No
+EMP-0068,31,Finance,Accountant,9.2,36839,2.8,No,6,27,5,Yes
+EMP-0069,29,Marketing,Marketing Analyst,8.0,122842,2.1,Yes,8,15,2,Yes
+EMP-0070,59,Sales,Sales Executive,0.2,74935,4.4,Yes,5,34,3,No
+EMP-0071,59,HR,HR Executive,13.8,69766,4.1,Yes,7,37,3,No
+EMP-0072,28,Engineering,QA Engineer,6.2,48858,3.1,No,4,39,5,Yes
+EMP-0073,54,HR,Recruiter,17.6,85015,3.7,No,4,2,4,No
+EMP-0074,25,Operations,Project Coordinator,3.8,94429,2.7,Yes,7,57,5,No
+EMP-0075,59,Engineering,Data Analyst,2.3,60033,3.9,Yes,1,21,5,No
+EMP-0076,55,Operations,Project Coordinator,2.0,52667,2.7,No,0,15,5,No
+EMP-0077,50,Operations,Operations Associate,7.6,40323,4.8,No,8,49,5,No
+EMP-0078,32,Marketing,Content Specialist,9.9,62376,2.6,Yes,2,35,3,Yes
+EMP-0079,43,Engineering,Software Engineer,16.9,59449,4.6,No,5,50,5,No
+EMP-0080,24,Marketing,Content Specialist,1.4,49926,3.2,No,8,41,2,No
+EMP-0081,36,Operations,Project Coordinator,12.4,113317,4.8,Yes,2,44,5,No
+EMP-0082,56,Operations,Operations Associate,6.5,65530,4.3,Yes,3,26,5,No
+EMP-0083,55,Operations,Project Coordinator,14.4,88467,4.2,Yes,7,32,2,No
+EMP-0084,23,Sales,Account Manager,2.4,47410,3.4,Yes,7,8,4,Yes
+EMP-0085,54,Engineering,Software Engineer,14.5,60648,4.5,No,4,5,2,No
+EMP-0086,47,Engineering,QA Engineer,2.9,137448,2.6,Yes,0,36,2,No
+EMP-0087,55,Marketing,Marketing Analyst,10.1,46538,1.5,Yes,8,1,4,No
+EMP-0088,49,Operations,Operations Associate,16.0,34619,2.5,No,8,19,5,Yes
+EMP-0089,51,Sales,Sales Executive,14.9,76121,3.5,No,1,7,3,No
+EMP-0090,42,HR,HR Executive,16.2,86061,4.6,Yes,4,50,2,No
+EMP-0091,32,HR,Recruiter,10.8,35776,2.3,No,4,7,4,No
+EMP-0092,55,Sales,Sales Executive,9.8,29435,2.5,No,6,9,5,No
+EMP-0093,54,Sales,Account Manager,16.8,99686,3.1,Yes,3,60,3,No
+EMP-0094,36,Marketing,Marketing Analyst,12.8,141974,4.9,Yes,5,56,3,No
+EMP-0095,44,Marketing,Content Specialist,3.4,44200,3.3,No,6,12,3,No
+EMP-0096,39,HR,HR Executive,5.6,95461,2.3,No,5,32,4,No
+EMP-0097,21,Engineering,QA Engineer,0.7,111058,2.8,Yes,6,39,4,No
+EMP-0098,41,Engineering,QA Engineer,9.8,90258,2.0,No,1,23,5,No
+EMP-0099,33,Sales,Sales Executive,10.0,58799,3.8,Yes,3,50,2,No
+EMP-0100,32,HR,Recruiter,10.5,105585,3.3,No,1,20,2,No
+EMP-0101,24,Operations,Operations Associate,0.7,90684,3.3,No,2,24,5,No
+EMP-0102,22,Marketing,Marketing Analyst,0.9,116133,4.9,Yes,3,47,4,No
+EMP-0103,38,Sales,Account Manager,15.9,85404,3.7,No,7,13,2,No
+EMP-0104,48,Finance,Accountant,2.9,92640,2.1,No,7,14,4,Yes
+EMP-0105,23,Marketing,Content Specialist,1.8,127276,4.7,No,4,22,5,No
+EMP-0106,29,Marketing,Marketing Analyst,7.0,119550,2.1,No,6,24,2,Yes
+EMP-0107,28,Sales,Account Manager,3.9,133493,4.1,No,7,39,2,No
+EMP-0108,51,HR,Recruiter,1.5,127374,2.5,No,3,27,4,No
+EMP-0109,43,Sales,Sales Executive,1.6,58375,1.7,No,2,47,3,Yes
+EMP-0110,59,HR,HR Executive,1.5,43287,2.4,Yes,3,54,2,No
+EMP-0111,41,HR,HR Executive,14.3,121304,2.5,Yes,6,21,3,Yes
+EMP-0112,26,Operations,Operations Associate,0.7,104371,1.6,Yes,1,7,5,No
+EMP-0113,45,Operations,Project Coordinator,10.4,33472,4.1,Yes,5,30,5,No
+EMP-0114,32,Sales,Account Manager,9.6,91332,2.4,No,0,5,3,No
+EMP-0115,35,Sales,Sales Executive,10.5,115431,4.0,Yes,1,1,3,No
+EMP-0116,28,Marketing,Content Specialist,7.2,91393,3.5,No,2,49,4,No
+EMP-0117,50,HR,Recruiter,8.8,113124,3.3,No,7,31,2,No
+EMP-0118,28,Operations,Operations Associate,0.5,87604,4.1,Yes,7,1,5,No
+EMP-0119,23,Operations,Operations Associate,2.8,119618,4.0,No,4,14,3,No
+EMP-0120,23,HR,Recruiter,1.4,49799,2.5,Yes,2,41,4,No
+EMP-0121,55,HR,HR Executive,11.2,85652,3.9,No,3,24,4,No
+EMP-0122,33,Sales,Sales Executive,6.4,122434,4.3,Yes,3,22,5,Yes
+EMP-0123,41,Engineering,Software Engineer,14.9,141323,3.5,Yes,4,50,5,Yes
+EMP-0124,42,Sales,Account Manager,5.1,51490,4.6,No,3,48,4,No
+EMP-0125,38,Operations,Operations Associate,0.9,57339,3.7,No,8,56,2,Yes
+EMP-0126,54,HR,Recruiter,14.4,122457,2.9,Yes,6,33,5,No
+EMP-0127,53,Sales,Sales Executive,5.0,44191,1.5,No,6,57,5,No
+EMP-0128,56,Engineering,Data Analyst,16.1,91305,1.8,Yes,4,19,4,Yes
+EMP-0129,25,Marketing,Content Specialist,0.7,56583,1.8,Yes,0,52,3,No
+EMP-0130,29,Marketing,Content Specialist,8.0,113414,4.3,Yes,8,24,4,No
+EMP-0131,39,Marketing,Marketing Analyst,12.5,65403,1.5,Yes,5,2,4,No
+EMP-0132,56,Sales,Account Manager,5.0,64492,3.1,No,7,31,2,No
+EMP-0133,39,Engineering,Software Engineer,10.0,142774,2.9,Yes,6,26,2,No
+EMP-0134,26,HR,HR Executive,0.6,121695,3.1,No,8,43,5,No
+EMP-0135,23,Engineering,Software Engineer,2.6,39443,3.2,Yes,6,12,4,No
+EMP-0136,47,Engineering,Software Engineer,12.5,61071,4.6,Yes,3,23,3,No
+EMP-0137,58,Operations,Project Coordinator,14.3,43293,3.9,No,0,7,3,No
+EMP-0138,48,Sales,Sales Executive,18.0,37807,3.0,Yes,3,58,5,No
+EMP-0139,59,Engineering,Data Analyst,9.7,52056,4.5,No,6,50,3,Yes
+EMP-0140,23,Engineering,Data Analyst,0.4,142502,1.7,Yes,3,45,5,Yes
+EMP-0141,23,Engineering,Data Analyst,2.3,94406,1.6,No,3,11,2,No
+EMP-0142,48,Sales,Sales Executive,8.5,111080,2.2,No,6,43,5,No
+EMP-0143,46,Operations,Project Coordinator,7.2,57233,2.2,No,3,9,4,No
+EMP-0144,27,Operations,Operations Associate,2.7,31786,3.0,No,7,45,5,Yes
+EMP-0145,43,Operations,Operations Associate,5.9,129006,3.2,Yes,0,24,5,Yes
+EMP-0146,21,Finance,Accountant,0.8,69576,4.7,Yes,2,26,5,No
+EMP-0147,50,Marketing,Marketing Analyst,4.0,28682,3.9,No,4,19,4,Yes
+EMP-0148,55,Sales,Account Manager,6.6,35467,4.7,Yes,1,35,4,No
+EMP-0149,37,HR,Recruiter,14.6,31936,3.4,No,0,2,2,No
+EMP-0150,25,Engineering,Data Analyst,2.9,115055,4.6,No,1,36,5,No
+EMP-0151,42,Sales,Sales Executive,3.5,122489,1.8,Yes,8,3,4,No
+EMP-0152,32,Marketing,Marketing Analyst,5.9,64656,1.6,No,2,28,4,Yes
+EMP-0153,27,Finance,Financial Analyst,3.0,92223,4.0,Yes,4,47,3,Yes
+EMP-0154,25,Sales,Account Manager,2.2,66015,3.0,Yes,1,40,4,Yes
+EMP-0155,45,Finance,Financial Analyst,2.8,61203,3.7,No,5,21,3,No
+EMP-0156,21,Operations,Operations Associate,0.7,91956,3.3,Yes,3,38,2,Yes
+EMP-0157,27,Operations,Project Coordinator,1.0,127211,2.2,Yes,3,26,3,Yes
+EMP-0158,45,Sales,Account Manager,14.5,116018,1.7,Yes,1,19,5,No
+EMP-0159,56,Marketing,Marketing Analyst,11.9,133237,4.2,No,8,12,3,No
+EMP-0160,27,HR,HR Executive,3.6,102040,4.0,Yes,1,4,5,No
+EMP-0161,23,Finance,Accountant,0.5,138362,3.9,No,8,52,3,No
+EMP-0162,41,Engineering,Data Analyst,2.7,85996,3.7,No,0,30,4,No
+EMP-0163,33,Marketing,Marketing Analyst,2.3,65841,2.7,Yes,2,48,2,No
+EMP-0164,45,HR,Recruiter,15.0,126479,2.9,No,3,30,4,No
+EMP-0165,52,Engineering,Data Analyst,14.3,104444,2.4,Yes,8,53,5,No
+EMP-0166,47,HR,Recruiter,8.8,123934,1.9,No,0,11,2,No
+EMP-0167,52,Finance,Financial Analyst,7.9,98559,4.9,Yes,5,36,3,No
+EMP-0168,57,Sales,Sales Executive,0.3,56496,2.0,No,6,34,3,No
+EMP-0169,38,Operations,Operations Associate,8.3,83765,3.5,No,6,10,3,No
+EMP-0170,48,Marketing,Marketing Analyst,9.2,85043,2.6,Yes,5,26,3,No
+EMP-0171,52,Engineering,Software Engineer,12.2,61763,4.5,No,0,40,5,No
+EMP-0172,59,Marketing,Marketing Analyst,7.4,28943,3.4,No,5,31,4,No
+EMP-0173,23,Marketing,Marketing Analyst,2.1,56774,4.5,Yes,0,2,4,No
+EMP-0174,28,HR,Recruiter,3.5,64358,3.8,No,6,53,2,No
+EMP-0175,46,Engineering,Data Analyst,17.9,96710,1.7,Yes,3,27,4,No
+EMP-0176,55,Operations,Operations Associate,8.2,51559,4.0,Yes,5,29,2,No
+EMP-0177,39,Marketing,Content Specialist,14.3,138050,4.3,No,7,13,3,No
+EMP-0178,33,Finance,Financial Analyst,12.8,33483,4.0,Yes,7,42,4,No
+EMP-0179,50,Finance,Accountant,7.6,77711,2.7,Yes,1,24,5,No
+EMP-0180,29,Operations,Operations Associate,7.7,94496,4.3,Yes,7,23,2,No
+EMP-0181,43,HR,HR Executive,17.5,39266,4.3,No,8,54,2,No
+EMP-0182,42,Finance,Financial Analyst,11.0,108439,4.0,Yes,2,51,3,No
+EMP-0183,57,HR,Recruiter,12.4,58460,1.8,No,3,9,2,Yes
+EMP-0184,41,HR,Recruiter,12.8,63696,3.5,Yes,8,1,2,No
+EMP-0185,55,Finance,Financial Analyst,12.0,90838,2.7,No,1,42,3,No
+EMP-0186,47,HR,HR Executive,16.5,113246,1.5,Yes,4,22,4,Yes
+EMP-0187,41,Sales,Account Manager,1.4,108265,2.9,Yes,2,16,4,No
+EMP-0188,29,Marketing,Content Specialist,0.6,135959,3.8,Yes,0,60,2,No
+EMP-0189,30,Engineering,Software Engineer,9.6,30719,2.1,Yes,3,46,4,Yes
+EMP-0190,42,Finance,Financial Analyst,4.5,100806,3.8,Yes,2,49,4,Yes
+EMP-0191,31,Marketing,Marketing Analyst,4.3,103863,2.1,No,6,42,3,No
+EMP-0192,55,Sales,Sales Executive,1.8,58445,3.5,No,2,19,3,No
+EMP-0193,43,Engineering,Software Engineer,5.2,143269,1.7,Yes,1,44,3,Yes
+EMP-0194,46,Marketing,Content Specialist,10.1,57483,1.7,Yes,0,11,5,Yes
+EMP-0195,56,Engineering,Data Analyst,10.0,44694,4.8,No,3,22,4,No
+EMP-0196,39,Operations,Project Coordinator,8.4,63883,3.1,No,5,43,3,No
+EMP-0197,48,Sales,Sales Executive,13.9,136294,4.1,No,6,36,5,No
+EMP-0198,35,HR,Recruiter,5.4,36453,3.5,No,8,11,3,No
+EMP-0199,44,Operations,Operations Associate,11.7,42208,2.0,Yes,3,50,3,No
+EMP-0200,59,HR,Recruiter,14.6,67527,3.4,No,6,11,4,No
+EMP-0201,54,Operations,Project Coordinator,5.2,33882,2.8,Yes,3,49,4,No
+EMP-0202,45,Marketing,Content Specialist,10.5,45191,1.9,No,0,58,3,Yes
+EMP-0203,47,Marketing,Content Specialist,7.5,60513,3.1,No,0,43,5,No
+EMP-0204,48,HR,Recruiter,4.4,94676,3.9,No,8,5,2,No
+EMP-0205,49,Engineering,QA Engineer,9.6,143234,2.5,No,5,21,2,Yes
+EMP-0206,55,Operations,Operations Associate,7.7,137041,3.1,No,1,41,5,No
+EMP-0207,32,Marketing,Content Specialist,8.9,81292,1.6,Yes,4,39,3,No
+EMP-0208,27,Operations,Project Coordinator,4.1,86511,2.9,Yes,4,10,5,No
+EMP-0209,31,Operations,Project Coordinator,9.2,76041,2.4,Yes,1,12,3,No
+EMP-0210,36,HR,HR Executive,15.5,103505,3.7,Yes,5,21,3,Yes
+EMP-0211,32,Sales,Sales Executive,2.5,75087,3.2,Yes,0,32,3,No
+EMP-0212,24,HR,Recruiter,1.1,128692,4.5,Yes,4,48,5,No
+EMP-0213,54,Engineering,Software Engineer,8.3,120342,2.5,No,5,27,2,No
+EMP-0214,58,Finance,Financial Analyst,3.5,136635,2.4,No,2,5,5,No
+EMP-0215,39,Finance,Financial Analyst,16.8,140463,3.7,Yes,5,51,2,No
+EMP-0216,53,Engineering,Data Analyst,0.3,30807,2.8,No,7,46,5,No
+EMP-0217,45,Finance,Financial Analyst,14.2,138861,2.9,Yes,0,13,3,No
+EMP-0218,51,HR,HR Executive,13.1,113269,2.4,Yes,8,17,4,No
+EMP-0219,55,Engineering,Software Engineer,5.8,70134,1.9,Yes,2,41,4,No
+EMP-0220,33,Sales,Account Manager,0.2,89632,4.8,No,1,52,2,No
+EMP-0221,32,Finance,Accountant,11.4,131733,1.7,Yes,1,4,3,Yes
+EMP-0222,31,Engineering,Data Analyst,9.9,63756,3.1,Yes,7,52,3,Yes
+EMP-0223,26,HR,Recruiter,0.7,39852,2.8,No,0,11,4,No
+EMP-0224,21,Marketing,Marketing Analyst,0.6,52877,3.4,No,0,39,5,No
+EMP-0225,44,Finance,Accountant,16.1,71506,4.6,Yes,8,4,5,No
+EMP-0226,53,Marketing,Content Specialist,0.3,97115,4.4,Yes,5,25,5,No
+EMP-0227,28,Sales,Sales Executive,2.4,110863,4.1,No,5,3,5,No
+EMP-0228,39,Finance,Financial Analyst,1.7,65778,1.8,No,0,4,3,No
+EMP-0229,27,Engineering,Software Engineer,4.0,102892,3.9,Yes,8,35,5,No
+EMP-0230,48,HR,HR Executive,0.7,73200,4.4,Yes,0,1,2,No
+EMP-0231,42,Operations,Project Coordinator,12.2,99468,2.8,Yes,6,59,3,No
+EMP-0232,38,Engineering,QA Engineer,2.5,82696,2.0,Yes,5,37,2,Yes
+EMP-0233,31,Sales,Sales Executive,9.4,116952,2.0,Yes,7,41,2,No
+EMP-0234,50,Operations,Project Coordinator,4.7,114469,4.0,Yes,6,44,3,No
+EMP-0235,28,HR,HR Executive,4.4,131707,3.9,No,0,27,2,No
+EMP-0236,29,HR,Recruiter,6.5,36645,2.0,Yes,5,27,4,No
+EMP-0237,36,Finance,Accountant,10.6,90498,3.2,No,6,3,2,No
+EMP-0238,39,Operations,Operations Associate,4.3,75656,3.9,Yes,7,5,3,No
+EMP-0239,38,HR,Recruiter,12.9,91229,2.3,Yes,8,57,2,No
+EMP-0240,53,Finance,Financial Analyst,13.4,77527,3.6,No,4,27,3,No
+EMP-0241,28,Finance,Accountant,6.9,63644,3.6,Yes,5,35,5,No
+EMP-0242,46,HR,HR Executive,2.4,77192,3.9,Yes,4,54,5,Yes
+EMP-0243,29,Operations,Project Coordinator,0.7,142118,4.8,Yes,2,21,4,No
+EMP-0244,39,HR,HR Executive,3.7,109407,1.7,Yes,4,13,5,No
+EMP-0245,51,Engineering,Software Engineer,10.7,128993,2.7,Yes,1,49,4,No
+EMP-0246,49,Operations,Operations Associate,16.0,37854,3.1,Yes,1,54,4,No
+EMP-0247,47,Finance,Accountant,8.7,55293,4.2,Yes,5,41,2,No
+EMP-0248,39,Finance,Financial Analyst,15.8,126730,2.6,No,1,56,3,No
+EMP-0249,55,Engineering,Software Engineer,1.0,68624,3.7,Yes,6,53,4,No
+EMP-0250,47,Operations,Project Coordinator,14.0,85340,3.7,No,3,38,2,No
+EMP-0251,44,Engineering,Data Analyst,9.5,66458,3.0,Yes,2,11,5,No
+EMP-0252,51,HR,Recruiter,15.0,35501,2.8,Yes,6,30,3,No
+EMP-0253,39,Engineering,QA Engineer,6.7,119051,1.5,No,0,8,5,No
+EMP-0254,59,Sales,Sales Executive,15.0,141967,4.2,No,8,41,5,No
+EMP-0255,58,Engineering,Software Engineer,14.4,139554,3.4,Yes,3,11,3,No
+EMP-0256,54,HR,HR Executive,8.9,97371,1.6,No,5,30,3,No
+EMP-0257,55,Operations,Operations Associate,9.8,121243,3.6,Yes,7,34,5,Yes
+EMP-0258,55,Sales,Account Manager,8.6,31054,3.1,Yes,4,40,5,No
+EMP-0259,24,Finance,Financial Analyst,2.5,72736,4.3,Yes,3,36,4,No
+EMP-0260,42,Finance,Financial Analyst,11.8,69528,4.6,Yes,7,50,2,Yes
+EMP-0261,37,Marketing,Content Specialist,9.3,69764,4.0,Yes,0,11,5,No
+EMP-0262,54,HR,HR Executive,10.4,94740,4.9,Yes,5,6,4,No
+EMP-0263,47,HR,Recruiter,14.7,123062,3.2,Yes,5,18,4,No
+EMP-0264,55,HR,HR Executive,17.5,106715,4.5,No,0,37,4,No
+EMP-0265,52,Operations,Operations Associate,3.2,135354,3.0,Yes,3,28,4,No
+EMP-0266,32,Sales,Sales Executive,6.2,127591,4.0,Yes,1,18,3,No
+EMP-0267,47,Sales,Account Manager,7.7,121935,4.7,Yes,7,46,2,No
+EMP-0268,57,Engineering,QA Engineer,16.1,81875,2.0,No,4,35,4,No
+EMP-0269,39,Sales,Sales Executive,17.4,68809,3.5,Yes,1,26,4,No
+EMP-0270,44,HR,Recruiter,10.8,38825,3.7,Yes,7,16,5,No
+EMP-0271,59,Operations,Operations Associate,11.5,135625,3.8,No,5,35,2,No
+EMP-0272,44,HR,Recruiter,7.3,139146,2.4,Yes,4,59,3,No
+EMP-0273,42,Operations,Operations Associate,15.3,58727,4.3,No,6,18,5,No
+EMP-0274,45,Marketing,Content Specialist,5.6,138315,2.3,Yes,6,4,5,Yes
+EMP-0275,41,Marketing,Marketing Analyst,5.1,37842,2.5,Yes,3,12,2,No
+EMP-0276,48,Operations,Operations Associate,10.5,94080,1.9,No,6,35,5,No
+EMP-0277,57,Finance,Financial Analyst,14.6,46456,2.7,Yes,4,60,4,Yes
+EMP-0278,58,Engineering,QA Engineer,12.8,68394,3.5,No,0,32,4,No
+EMP-0279,30,Operations,Project Coordinator,4.0,95355,3.1,No,2,47,5,Yes
+EMP-0280,53,Engineering,Data Analyst,8.3,54346,4.4,No,2,56,3,No
+EMP-0281,38,Sales,Sales Executive,17.3,136359,2.2,No,6,48,5,No
+EMP-0282,29,Finance,Accountant,1.5,81310,1.6,No,4,12,2,No
+EMP-0283,41,Engineering,Data Analyst,9.2,140205,3.4,Yes,7,7,3,Yes
+EMP-0284,49,HR,HR Executive,6.6,72750,2.8,No,7,20,3,No
+EMP-0285,26,Marketing,Marketing Analyst,4.5,78646,2.4,No,6,28,2,No
+EMP-0286,49,HR,HR Executive,11.9,31006,4.6,No,6,29,3,No
+EMP-0287,31,HR,Recruiter,3.6,49498,1.8,No,6,7,4,No
+EMP-0288,22,HR,HR Executive,0.3,29181,2.7,Yes,2,58,3,No
+EMP-0289,48,Engineering,QA Engineer,10.7,71243,2.5,Yes,1,47,3,No
+EMP-0290,57,Marketing,Content Specialist,5.5,84021,4.6,Yes,6,59,2,Yes
+EMP-0291,48,Operations,Operations Associate,3.8,96171,3.7,Yes,3,37,3,No
+EMP-0292,28,Operations,Project Coordinator,2.3,95825,2.5,No,2,15,2,No
+EMP-0293,42,Operations,Project Coordinator,1.7,86213,2.2,Yes,5,7,2,No
+EMP-0294,27,HR,Recruiter,1.7,43870,4.2,Yes,6,2,4,No
+EMP-0295,50,Finance,Financial Analyst,0.4,110907,2.2,No,8,40,2,Yes
+EMP-0296,56,Finance,Financial Analyst,6.0,135707,3.3,Yes,1,25,5,No
+EMP-0297,59,Operations,Operations Associate,1.1,61321,4.0,No,4,5,4,No
+EMP-0298,32,Sales,Sales Executive,4.4,53425,4.5,No,1,46,5,No
+EMP-0299,35,HR,Recruiter,10.4,53833,2.7,Yes,8,51,4,No
+EMP-0300,34,Operations,Operations Associate,13.2,142079,3.3,Yes,6,18,2,Yes
+EMP-0301,52,Engineering,Software Engineer,15.0,62279,2.4,No,6,12,4,No
+EMP-0302,40,HR,Recruiter,10.9,136764,3.3,Yes,7,23,2,No
+EMP-0303,32,HR,Recruiter,9.7,143200,4.5,No,3,57,2,No
+EMP-0304,54,Finance,Financial Analyst,14.8,58237,3.4,Yes,7,14,3,Yes
+EMP-0305,54,Sales,Sales Executive,15.5,121691,4.9,No,6,47,5,No
+EMP-0306,49,Operations,Operations Associate,17.4,55588,3.3,No,4,10,5,No
+EMP-0307,37,Finance,Financial Analyst,4.2,58099,3.8,Yes,7,29,2,No
+EMP-0308,53,Operations,Operations Associate,13.0,97874,4.8,No,3,25,2,No
+EMP-0309,59,Engineering,QA Engineer,4.8,89676,2.6,Yes,2,11,2,Yes
+EMP-0310,40,Marketing,Marketing Analyst,5.1,99044,2.3,Yes,7,1,5,No
+EMP-0311,27,Engineering,Data Analyst,0.8,87397,4.6,Yes,4,33,5,No
+EMP-0312,22,Sales,Account Manager,0.7,133857,3.9,No,5,1,5,No
+EMP-0313,40,Sales,Sales Executive,15.9,60119,1.8,Yes,3,52,5,Yes
+EMP-0314,37,Finance,Accountant,3.8,29029,3.0,Yes,0,43,2,No
+EMP-0315,51,Marketing,Content Specialist,14.3,141130,4.6,Yes,8,58,2,Yes
+EMP-0316,30,Finance,Accountant,2.6,82771,3.1,Yes,8,51,2,Yes
+EMP-0317,46,Marketing,Content Specialist,14.1,38646,3.5,Yes,6,23,5,No
+EMP-0318,39,Operations,Project Coordinator,7.9,110565,3.3,Yes,5,31,3,No
+EMP-0319,30,HR,HR Executive,2.8,36478,3.7,No,1,33,5,No
+EMP-0320,50,HR,HR Executive,14.4,31232,4.3,No,4,34,4,No
+EMP-0321,28,Engineering,Data Analyst,7.3,41906,5.0,Yes,2,25,3,No
+EMP-0322,48,Operations,Operations Associate,17.6,44374,2.0,No,6,46,3,No
+EMP-0323,29,Sales,Account Manager,7.8,63857,3.2,Yes,1,58,5,No
+EMP-0324,26,Marketing,Content Specialist,2.7,57144,3.7,Yes,4,16,2,No
+EMP-0325,26,Marketing,Content Specialist,4.5,126157,3.6,Yes,4,49,3,Yes
+EMP-0326,23,Operations,Project Coordinator,1.7,86986,4.6,No,2,58,2,Yes
+EMP-0327,45,Sales,Account Manager,7.0,134825,4.2,Yes,1,13,2,No
+EMP-0328,39,Finance,Accountant,17.5,80217,1.8,Yes,5,21,4,No
+EMP-0329,44,Finance,Financial Analyst,12.3,117566,2.5,Yes,6,59,3,Yes
+EMP-0330,42,Engineering,Software Engineer,14.9,77708,1.7,No,8,9,4,No
+EMP-0331,33,Engineering,Data Analyst,1.2,65603,2.5,No,1,56,3,No
+EMP-0332,47,Sales,Account Manager,11.6,111933,3.9,No,5,34,3,No
+EMP-0333,30,Operations,Project Coordinator,9.7,90664,2.8,No,5,49,2,No
+EMP-0334,34,Sales,Account Manager,12.3,106746,4.1,No,8,22,4,No
+EMP-0335,32,Engineering,Data Analyst,0.2,124998,2.5,Yes,8,35,2,No
+EMP-0336,58,Marketing,Content Specialist,4.1,30407,3.3,Yes,4,25,3,No
+EMP-0337,47,Sales,Sales Executive,16.4,119143,2.7,Yes,7,27,2,No
+EMP-0338,50,Operations,Project Coordinator,1.2,137715,3.5,No,8,16,5,No
+EMP-0339,51,Finance,Financial Analyst,14.7,130441,4.2,Yes,8,15,5,No
+EMP-0340,42,Marketing,Marketing Analyst,15.1,112242,2.3,No,6,11,3,Yes
+EMP-0341,41,Engineering,Software Engineer,14.2,90819,2.3,No,8,49,2,No
+EMP-0342,34,HR,HR Executive,6.8,46610,3.9,Yes,6,39,2,No
+EMP-0343,54,Finance,Financial Analyst,15.3,74274,4.7,No,0,19,5,No
+EMP-0344,50,Finance,Accountant,14.6,67770,2.6,No,5,39,4,No
+EMP-0345,55,HR,HR Executive,9.1,123118,4.8,No,6,8,3,No
+EMP-0346,49,Operations,Project Coordinator,8.9,120399,4.3,Yes,8,34,3,No
+EMP-0347,49,Sales,Account Manager,8.2,74946,2.0,No,0,27,4,Yes
+EMP-0348,46,Sales,Sales Executive,14.1,53848,2.1,No,5,21,5,No
+EMP-0349,50,Operations,Operations Associate,14.9,57715,3.1,No,1,15,4,No
+EMP-0350,25,Finance,Accountant,2.7,55682,4.4,No,2,43,5,No
+EMP-0351,42,Engineering,Software Engineer,1.7,111660,4.8,Yes,3,10,5,Yes
+EMP-0352,23,Marketing,Content Specialist,0.2,103964,4.3,Yes,6,38,5,Yes
+EMP-0353,33,HR,HR Executive,2.1,122122,4.8,Yes,0,31,4,No
+EMP-0354,22,HR,Recruiter,0.4,86721,2.8,No,2,2,4,Yes
+EMP-0355,35,Operations,Operations Associate,8.7,28638,3.0,No,2,3,4,No
+EMP-0356,57,HR,HR Executive,5.1,79237,2.3,No,5,13,2,No
+EMP-0357,40,Sales,Sales Executive,0.6,125365,4.5,Yes,6,19,2,Yes
+EMP-0358,40,Marketing,Marketing Analyst,15.9,81578,2.9,No,5,60,5,No
+EMP-0359,44,Finance,Financial Analyst,5.2,105001,3.6,Yes,7,53,2,No
+EMP-0360,44,Engineering,Software Engineer,6.2,31922,3.7,No,3,23,4,No
+EMP-0361,41,Operations,Operations Associate,12.7,127858,1.9,Yes,5,36,4,No
+EMP-0362,33,Marketing,Content Specialist,1.5,29716,3.6,No,1,54,5,No
+EMP-0363,25,Sales,Sales Executive,2.8,70826,3.0,No,6,32,4,No
+EMP-0364,57,HR,Recruiter,14.9,32807,3.2,Yes,2,26,5,No
+EMP-0365,57,Finance,Accountant,14.8,65067,3.5,No,1,17,5,No
+EMP-0366,54,Marketing,Content Specialist,12.6,125000,1.6,Yes,4,40,3,Yes
+EMP-0367,31,HR,Recruiter,9.2,56257,1.5,No,4,45,2,No
+EMP-0368,23,Engineering,Data Analyst,2.3,46387,3.5,Yes,8,24,3,Yes
+EMP-0369,34,HR,Recruiter,8.9,107965,2.9,Yes,3,54,3,Yes
+EMP-0370,51,Sales,Account Manager,4.3,84328,2.5,Yes,0,15,3,No
+EMP-0371,59,Sales,Account Manager,4.8,78398,4.6,No,0,37,5,No
+EMP-0372,49,Marketing,Marketing Analyst,6.6,68574,2.0,Yes,6,51,3,No
+EMP-0373,39,Marketing,Marketing Analyst,12.9,125684,3.6,Yes,4,7,5,No
+EMP-0374,47,Engineering,Software Engineer,7.9,38375,4.4,No,4,13,3,No
+EMP-0375,42,Operations,Operations Associate,6.5,142599,1.5,No,3,4,5,Yes
+EMP-0376,31,Marketing,Content Specialist,8.5,53382,2.7,No,8,45,2,No
+EMP-0377,56,Finance,Financial Analyst,2.9,30503,3.9,Yes,6,34,4,Yes
+EMP-0378,27,Operations,Project Coordinator,2.6,54010,2.2,No,6,28,2,No
+EMP-0379,50,HR,HR Executive,6.5,39719,3.8,Yes,4,23,5,No
+EMP-0380,23,HR,Recruiter,0.3,90912,2.5,No,5,6,5,Yes
+EMP-0381,41,Sales,Account Manager,7.9,122973,2.0,Yes,7,26,2,Yes
+EMP-0382,25,Sales,Sales Executive,4.7,32113,3.3,Yes,0,38,3,No
+EMP-0383,34,Engineering,Software Engineer,12.2,66565,2.0,No,2,32,3,No
+EMP-0384,51,HR,HR Executive,7.2,36098,3.2,Yes,8,34,4,Yes
+EMP-0385,24,Marketing,Content Specialist,2.0,49746,2.3,Yes,7,2,2,No
+EMP-0386,45,HR,HR Executive,5.6,112257,4.3,Yes,7,23,2,Yes
+EMP-0387,59,Finance,Accountant,16.5,87557,4.4,No,4,55,2,No
+EMP-0388,59,Operations,Operations Associate,3.4,60929,4.2,Yes,7,32,4,Yes
+EMP-0389,25,Engineering,Software Engineer,1.8,87729,2.6,Yes,3,10,5,No
+EMP-0390,32,HR,Recruiter,2.9,124129,3.0,Yes,8,60,2,No
+EMP-0391,24,Operations,Project Coordinator,2.3,32700,5.0,No,8,14,3,No
+EMP-0392,26,HR,Recruiter,4.0,88951,4.3,Yes,0,7,2,Yes
+EMP-0393,54,Engineering,Data Analyst,0.8,116001,3.2,Yes,8,26,2,Yes
+EMP-0394,56,HR,HR Executive,16.5,124438,4.5,Yes,0,11,3,No
+EMP-0395,53,Finance,Accountant,8.2,123235,3.2,No,2,17,4,Yes
+EMP-0396,32,Sales,Account Manager,10.4,39211,4.4,No,2,46,5,No
+EMP-0397,30,Marketing,Content Specialist,7.9,31533,3.6,No,0,13,2,No
+EMP-0398,23,Finance,Accountant,0.9,59841,4.4,Yes,0,24,3,Yes
+EMP-0399,49,Engineering,Software Engineer,15.1,48095,3.2,Yes,2,42,5,No
+EMP-0400,30,Engineering,Software Engineer,1.9,88741,1.6,No,7,1,3,No
+EMP-0401,51,Engineering,Data Analyst,8.7,69179,2.3,Yes,3,60,3,No
+EMP-0402,48,Marketing,Content Specialist,7.6,101984,1.8,No,1,32,4,No
+EMP-0403,38,Operations,Operations Associate,6.1,52787,2.8,Yes,3,14,3,No
+EMP-0404,42,Engineering,Software Engineer,8.8,35534,4.2,No,0,25,5,No
+EMP-0405,35,Sales,Account Manager,7.6,68163,2.6,No,0,50,2,No
+EMP-0406,47,Sales,Sales Executive,10.7,73217,1.6,Yes,8,42,4,No
+EMP-0407,38,Sales,Sales Executive,6.4,130169,3.8,No,5,52,2,No
+EMP-0408,38,Finance,Accountant,1.5,114039,3.5,No,7,2,4,No
+EMP-0409,23,Engineering,Data Analyst,2.9,56961,3.2,No,5,6,4,No
+EMP-0410,26,Marketing,Marketing Analyst,5.3,119909,4.3,No,5,42,4,No
+EMP-0411,33,Finance,Accountant,2.0,86746,2.3,No,6,53,2,Yes
+EMP-0412,39,HR,HR Executive,17.8,91571,4.6,Yes,1,45,5,Yes
+EMP-0413,31,Engineering,QA Engineer,9.3,54381,4.0,No,6,44,2,Yes
+EMP-0414,30,Sales,Sales Executive,2.5,44835,2.6,No,1,45,3,No
+EMP-0415,35,Operations,Operations Associate,5.2,93469,4.6,No,3,16,4,No
+EMP-0416,58,Finance,Financial Analyst,14.8,85360,4.4,Yes,0,9,2,No
+EMP-0417,55,Sales,Account Manager,11.6,54747,4.0,No,2,26,2,Yes
+EMP-0418,55,Engineering,QA Engineer,11.6,136390,1.8,No,4,44,2,Yes
+EMP-0419,49,Operations,Operations Associate,8.8,64709,2.4,No,6,12,3,No
+EMP-0420,53,Sales,Sales Executive,6.5,60022,3.0,Yes,5,41,2,No
+EMP-0421,54,Sales,Account Manager,10.7,31548,2.5,Yes,3,5,5,Yes
+EMP-0422,37,Operations,Project Coordinator,14.9,143770,3.4,No,5,21,3,No
+EMP-0423,34,Operations,Project Coordinator,12.9,124880,4.6,No,7,48,2,No
+EMP-0424,38,Finance,Financial Analyst,14.3,87663,3.6,Yes,5,31,3,Yes
+EMP-0425,46,Finance,Financial Analyst,16.2,99421,4.9,No,2,53,2,Yes
+EMP-0426,22,Sales,Account Manager,1.4,124165,1.8,Yes,2,14,3,Yes
+EMP-0427,47,Operations,Project Coordinator,13.5,130790,4.5,Yes,1,42,3,Yes
+EMP-0428,31,Marketing,Content Specialist,8.5,105950,1.7,No,8,21,2,No
+EMP-0429,35,Engineering,Software Engineer,3.1,92858,3.5,Yes,5,59,5,No
+EMP-0430,50,HR,Recruiter,4.0,52544,1.5,Yes,8,30,2,No
+EMP-0431,24,Finance,Financial Analyst,1.1,134507,3.5,Yes,0,58,5,No
+EMP-0432,45,Engineering,Software Engineer,3.0,68828,2.5,Yes,1,1,4,No
+EMP-0433,50,Operations,Operations Associate,2.5,53507,3.0,Yes,1,6,3,Yes
+EMP-0434,59,Operations,Operations Associate,7.9,97569,2.3,Yes,0,32,2,No
+EMP-0435,42,HR,Recruiter,0.7,104936,3.0,No,8,10,5,No
+EMP-0436,38,HR,HR Executive,12.9,65538,2.8,Yes,2,11,4,No
+EMP-0437,37,HR,HR Executive,12.0,108239,2.2,No,7,26,5,No
+EMP-0438,28,HR,Recruiter,1.0,128542,3.3,No,8,14,2,No
+EMP-0439,49,Engineering,Data Analyst,17.1,65811,3.8,Yes,2,38,2,No
+EMP-0440,45,Finance,Accountant,5.8,85554,2.3,Yes,3,25,2,No
+EMP-0441,32,Finance,Accountant,9.3,52656,3.4,Yes,5,4,4,No
+EMP-0442,46,Operations,Project Coordinator,9.3,138374,3.7,Yes,6,36,5,No
+EMP-0443,58,Sales,Sales Executive,4.8,144066,3.8,No,2,2,3,No
+EMP-0444,51,Finance,Financial Analyst,8.2,36275,3.5,No,3,14,3,No
+EMP-0445,29,Operations,Project Coordinator,6.3,91921,2.9,No,7,19,4,No
+EMP-0446,53,Operations,Operations Associate,1.1,85484,4.8,Yes,7,8,3,No
+EMP-0447,21,HR,HR Executive,0.3,44989,3.7,No,1,59,5,No
+EMP-0448,54,Engineering,Data Analyst,16.8,71532,4.5,Yes,6,25,2,No
+EMP-0449,23,Operations,Operations Associate,0.6,87522,2.5,No,4,46,2,No
+EMP-0450,22,HR,Recruiter,1.4,46484,4.3,No,6,15,2,No
+EMP-0451,56,Engineering,Data Analyst,14.4,50568,4.2,No,8,48,3,No
+EMP-0452,44,Sales,Sales Executive,9.8,48251,3.4,No,1,57,2,No
+EMP-0453,21,Engineering,QA Engineer,0.2,105232,3.8,No,7,18,2,No
+EMP-0454,34,Marketing,Marketing Analyst,0.4,72765,4.9,Yes,5,50,4,No
+EMP-0455,28,HR,Recruiter,1.7,44124,3.4,Yes,4,23,5,No
+EMP-0456,49,Operations,Project Coordinator,12.5,133296,2.6,Yes,3,10,3,No
+EMP-0457,53,Engineering,Software Engineer,13.4,99378,4.6,No,0,19,3,No
+EMP-0458,45,Sales,Sales Executive,15.1,33783,4.5,No,1,28,2,No
+EMP-0459,45,HR,HR Executive,6.4,85977,4.4,Yes,7,3,3,No
+EMP-0460,48,Sales,Sales Executive,8.9,132686,1.9,Yes,5,13,2,No
+EMP-0461,42,Finance,Accountant,16.4,89084,5.0,Yes,3,8,5,No
+EMP-0462,22,Engineering,Data Analyst,0.3,106951,3.5,Yes,2,14,3,No
+EMP-0463,47,Engineering,QA Engineer,12.4,70950,2.7,Yes,6,13,3,Yes
+EMP-0464,47,Finance,Accountant,15.5,55508,2.3,Yes,1,50,3,No
+EMP-0465,46,Marketing,Marketing Analyst,3.8,38030,2.0,No,3,49,5,Yes
+EMP-0466,37,HR,Recruiter,7.9,53500,3.0,Yes,7,50,4,No
+EMP-0467,53,HR,Recruiter,9.5,50968,3.9,Yes,3,27,3,No
+EMP-0468,36,Engineering,QA Engineer,9.1,66824,2.7,Yes,2,45,2,No
+EMP-0469,34,Marketing,Content Specialist,5.3,119518,4.3,No,4,34,2,No
+EMP-0470,57,HR,Recruiter,11.2,144642,3.1,Yes,1,33,2,Yes
+EMP-0471,31,Engineering,QA Engineer,10.0,55259,2.5,No,5,7,5,No
+EMP-0472,39,Marketing,Marketing Analyst,7.5,35552,2.4,No,0,4,4,No
+EMP-0473,22,Operations,Project Coordinator,1.9,55785,3.9,No,1,11,4,No
+EMP-0474,25,Operations,Project Coordinator,0.6,116618,3.7,Yes,1,17,4,Yes
+EMP-0475,23,Engineering,Data Analyst,2.4,60963,3.2,No,0,42,2,No
+EMP-0476,25,Operations,Project Coordinator,0.7,93462,4.1,No,0,30,3,No
+EMP-0477,53,HR,Recruiter,8.5,129215,2.9,No,1,38,3,No
+EMP-0478,46,Engineering,QA Engineer,12.6,81615,4.4,No,4,48,4,Yes
+EMP-0479,23,HR,HR Executive,1.6,144758,4.8,No,0,33,5,No
+EMP-0480,39,Marketing,Marketing Analyst,1.9,48147,2.2,No,3,11,3,Yes
+EMP-0481,56,Finance,Financial Analyst,9.7,52298,2.4,No,6,60,4,Yes
+EMP-0482,44,HR,HR Executive,9.4,35291,4.5,Yes,5,44,3,No
+EMP-0483,54,Operations,Project Coordinator,0.4,108164,4.3,Yes,7,17,4,No
+EMP-0484,40,Engineering,Data Analyst,10.4,42858,1.7,No,1,36,3,No
+EMP-0485,51,HR,HR Executive,2.9,94173,4.9,Yes,2,28,4,No
+EMP-0486,27,Finance,Accountant,0.7,111782,4.8,No,1,39,5,No
+EMP-0487,34,Finance,Financial Analyst,12.6,67040,2.5,No,1,29,4,No
+EMP-0488,27,HR,Recruiter,6.7,92725,5.0,No,2,14,5,No
+EMP-0489,23,Engineering,Data Analyst,1.2,41373,3.6,No,5,25,5,No
+EMP-0490,34,Finance,Accountant,14.0,144368,2.7,No,3,21,3,No
+EMP-0491,23,Operations,Operations Associate,1.9,58165,2.4,No,4,50,4,No
+EMP-0492,42,Sales,Sales Executive,9.7,30963,4.7,Yes,0,36,3,No
+EMP-0493,50,Operations,Operations Associate,17.1,31512,2.3,Yes,2,53,3,No
+EMP-0494,28,Finance,Financial Analyst,1.0,119043,2.3,No,8,47,4,No
+EMP-0495,25,Operations,Operations Associate,3.5,34957,1.9,Yes,2,10,2,No
+EMP-0496,36,Finance,Accountant,5.7,113663,4.7,Yes,0,34,3,No
+EMP-0497,28,HR,Recruiter,0.8,138101,2.5,No,0,22,3,No
+EMP-0498,23,Sales,Sales Executive,0.9,70198,4.1,Yes,4,2,2,Yes
+EMP-0499,41,HR,HR Executive,3.0,70381,2.6,No,6,9,2,Yes
+EMP-0500,40,Finance,Financial Analyst,2.7,111640,4.8,No,2,30,4,No
+EMP-0501,53,Marketing,Content Specialist,5.7,52359,1.9,No,7,4,2,No
+EMP-0502,22,Operations,Project Coordinator,0.9,90367,3.8,Yes,1,23,4,No
+EMP-0503,46,Marketing,Content Specialist,5.0,78591,4.8,No,1,47,4,No
+EMP-0504,41,Sales,Account Manager,1.6,80091,3.5,Yes,7,43,3,Yes
+EMP-0505,22,Engineering,QA Engineer,1.0,138824,3.8,Yes,5,23,5,No
+EMP-0506,34,Engineering,QA Engineer,12.2,80543,4.0,Yes,8,38,3,No
+EMP-0507,57,Engineering,Data Analyst,7.9,134706,3.9,No,3,26,5,No
+EMP-0508,48,Finance,Accountant,5.9,40757,2.8,No,2,21,4,No
+EMP-0509,45,Finance,Accountant,7.6,120852,3.9,No,4,3,5,No
+EMP-0510,38,Marketing,Marketing Analyst,2.1,76731,4.3,Yes,8,35,3,Yes
+EMP-0511,36,Finance,Accountant,3.3,117819,4.0,Yes,4,20,5,Yes
+EMP-0512,54,Marketing,Content Specialist,1.1,110519,3.8,Yes,5,39,5,Yes
+EMP-0513,52,Finance,Accountant,14.6,43166,3.1,Yes,2,34,4,No
+EMP-0514,33,Operations,Project Coordinator,2.8,35381,2.8,Yes,2,24,5,No
+EMP-0515,23,Marketing,Marketing Analyst,1.1,79136,2.9,Yes,2,25,2,No
+EMP-0516,35,HR,Recruiter,3.4,87497,1.6,Yes,0,54,5,No
+EMP-0517,58,Finance,Financial Analyst,11.0,121009,1.8,Yes,3,39,3,No
+EMP-0518,48,Engineering,Software Engineer,7.9,118996,3.2,Yes,6,20,4,Yes
+EMP-0519,26,Sales,Sales Executive,3.8,114862,1.8,No,6,45,3,No
+EMP-0520,49,Sales,Sales Executive,6.5,30473,4.8,No,6,50,4,No
+EMP-0521,58,HR,HR Executive,17.0,29668,2.2,Yes,2,35,2,Yes
+EMP-0522,58,Engineering,Data Analyst,4.0,53156,4.0,Yes,4,51,4,No
+EMP-0523,59,Marketing,Marketing Analyst,15.7,94233,4.8,No,7,1,3,No
+EMP-0524,34,Engineering,Software Engineer,2.8,57377,4.9,No,2,20,4,No
+EMP-0525,52,Marketing,Content Specialist,13.2,39837,2.5,Yes,5,25,4,Yes
+EMP-0526,36,Finance,Accountant,1.1,50940,4.1,No,0,15,2,No
+EMP-0527,33,Operations,Operations Associate,5.3,138719,2.2,No,8,29,3,No
+EMP-0528,25,Sales,Sales Executive,1.7,84015,5.0,Yes,3,22,3,No
+EMP-0529,52,Finance,Financial Analyst,8.6,93225,1.7,Yes,2,1,3,No
+EMP-0530,26,Operations,Project Coordinator,1.0,59367,2.4,Yes,2,60,5,No
+EMP-0531,54,HR,HR Executive,11.0,57024,4.7,Yes,4,5,5,Yes
+EMP-0532,46,Marketing,Marketing Analyst,0.2,71023,2.8,Yes,5,44,5,Yes
+EMP-0533,50,Finance,Financial Analyst,14.6,68279,2.5,Yes,6,33,3,Yes
+EMP-0534,43,Sales,Sales Executive,16.6,30337,4.4,No,4,57,4,No
+EMP-0535,24,Finance,Accountant,1.1,64916,2.7,Yes,8,15,3,No
+EMP-0536,52,Marketing,Content Specialist,5.3,127994,2.5,No,5,49,4,No
+EMP-0537,31,Finance,Accountant,1.9,28327,4.3,No,2,48,2,No
+EMP-0538,49,Operations,Operations Associate,17.1,41122,3.3,Yes,5,51,5,No
+EMP-0539,51,Marketing,Marketing Analyst,0.5,68902,3.3,Yes,6,32,3,No
+EMP-0540,55,Sales,Account Manager,3.7,121497,4.2,Yes,5,15,5,No
+EMP-0541,44,HR,HR Executive,16.0,58340,2.6,No,7,24,4,No
+EMP-0542,58,Marketing,Marketing Analyst,17.6,104015,3.8,Yes,1,40,5,No
+EMP-0543,50,HR,Recruiter,10.2,39617,3.1,Yes,4,47,3,Yes
+EMP-0544,48,HR,HR Executive,7.1,105372,3.8,No,0,28,2,No
+EMP-0545,36,Marketing,Marketing Analyst,11.0,52483,4.5,Yes,8,31,3,No
+EMP-0546,29,Sales,Sales Executive,3.7,70585,2.0,No,7,9,5,No
+EMP-0547,28,HR,Recruiter,3.8,142550,2.7,No,3,42,5,No
+EMP-0548,52,Marketing,Content Specialist,16.6,89053,1.8,Yes,4,2,5,No
+EMP-0549,21,Finance,Accountant,0.8,104032,4.8,Yes,6,28,5,Yes
+EMP-0550,21,Marketing,Content Specialist,0.6,116489,4.9,Yes,5,50,2,No
+EMP-0551,30,Finance,Accountant,2.8,140660,3.9,No,2,11,4,No
+EMP-0552,50,Finance,Accountant,12.5,98978,3.0,Yes,7,37,2,No
+EMP-0553,53,HR,Recruiter,16.6,103070,3.3,No,7,40,5,No
+EMP-0554,53,Sales,Sales Executive,1.7,120136,2.2,No,8,36,4,No
+EMP-0555,23,Operations,Project Coordinator,2.5,59138,1.7,No,6,25,5,No
+EMP-0556,42,Finance,Financial Analyst,9.8,130003,2.0,Yes,4,47,5,No
+EMP-0557,25,Sales,Account Manager,2.5,90289,3.8,No,5,10,2,No
+EMP-0558,29,Finance,Financial Analyst,2.6,82915,2.0,Yes,3,37,2,Yes
+EMP-0559,26,Marketing,Content Specialist,2.8,118190,2.2,Yes,0,45,2,No
+EMP-0560,21,Operations,Project Coordinator,0.8,35405,2.3,Yes,1,44,3,Yes
+EMP-0561,41,Sales,Account Manager,11.6,134684,2.2,Yes,6,57,4,No
+EMP-0562,58,Sales,Account Manager,11.4,39020,4.3,Yes,3,23,2,Yes
+EMP-0563,28,HR,HR Executive,4.7,135393,2.1,Yes,6,2,2,No
+EMP-0564,47,Marketing,Content Specialist,17.1,43933,2.7,No,3,21,5,No
+EMP-0565,43,Operations,Project Coordinator,13.4,77960,2.1,No,3,12,4,No
+EMP-0566,54,Finance,Accountant,13.4,47048,2.0,Yes,6,22,3,No
+EMP-0567,24,HR,Recruiter,2.4,60990,4.7,No,7,32,5,No
+EMP-0568,53,Marketing,Marketing Analyst,8.8,135047,3.0,No,8,20,4,No
+EMP-0569,59,Operations,Operations Associate,1.4,118985,1.7,Yes,7,57,3,Yes
+EMP-0570,59,Sales,Sales Executive,9.4,99613,2.9,No,0,34,5,No
+EMP-0571,49,Marketing,Content Specialist,11.8,114510,1.8,Yes,6,57,5,Yes
+EMP-0572,47,HR,HR Executive,0.7,48837,3.4,No,8,27,4,No
+EMP-0573,53,Sales,Account Manager,4.1,140991,4.5,No,3,52,5,No
+EMP-0574,36,Sales,Account Manager,6.1,140574,3.5,Yes,3,36,2,No
+EMP-0575,36,HR,HR Executive,10.1,84979,2.8,No,8,5,2,No
+EMP-0576,22,Operations,Project Coordinator,1.8,88590,2.9,No,3,25,2,No
+EMP-0577,32,Operations,Operations Associate,9.4,37242,2.0,No,2,49,2,No
+EMP-0578,46,Operations,Operations Associate,13.2,119681,4.1,Yes,8,24,3,No
+EMP-0579,23,Engineering,Data Analyst,1.0,60779,2.1,No,3,15,3,No
+EMP-0580,41,HR,HR Executive,9.3,119129,3.3,Yes,1,9,4,Yes
+EMP-0581,56,Finance,Financial Analyst,9.5,120984,3.1,No,2,9,5,No
+EMP-0582,29,Sales,Account Manager,6.8,85304,2.7,No,7,42,5,Yes
+EMP-0583,25,Marketing,Content Specialist,1.6,134985,3.6,Yes,4,35,3,Yes
+EMP-0584,52,Marketing,Marketing Analyst,14.4,35996,3.3,Yes,4,30,3,No
+EMP-0585,21,Marketing,Marketing Analyst,0.8,47776,2.7,Yes,4,16,2,Yes
+EMP-0586,27,Sales,Sales Executive,3.4,32629,2.0,Yes,1,44,5,No
+EMP-0587,22,Sales,Sales Executive,1.5,138820,2.4,Yes,2,60,2,Yes
+EMP-0588,25,HR,Recruiter,0.6,45808,3.4,No,3,58,4,No
+EMP-0589,48,Marketing,Marketing Analyst,11.0,142778,2.2,Yes,4,15,4,No
+EMP-0590,35,Marketing,Content Specialist,8.1,66568,3.5,Yes,6,42,4,No
+EMP-0591,33,Operations,Project Coordinator,4.8,39556,4.2,Yes,0,11,3,No
+EMP-0592,57,Operations,Operations Associate,0.7,93526,3.8,Yes,2,11,3,No
+EMP-0593,25,HR,HR Executive,4.9,32021,4.7,No,1,40,2,No
+EMP-0594,55,Marketing,Content Specialist,1.8,32445,3.4,No,4,15,2,No
+EMP-0595,57,HR,Recruiter,11.4,29195,4.7,Yes,2,15,3,No
+EMP-0596,29,Finance,Accountant,7.7,103978,1.5,No,1,60,4,No
+EMP-0597,57,HR,Recruiter,11.9,41611,2.4,No,4,19,5,No
+EMP-0598,56,Operations,Project Coordinator,2.9,59858,3.3,No,4,59,3,No
+EMP-0599,36,Sales,Account Manager,2.6,94060,1.5,No,5,54,3,No
+EMP-0600,38,Marketing,Marketing Analyst,8.7,140435,3.0,Yes,0,39,5,No
+EMP-0601,34,Finance,Accountant,8.6,82193,4.1,Yes,0,46,4,No
+EMP-0602,40,Sales,Sales Executive,4.9,124926,5.0,Yes,4,28,3,Yes
+EMP-0603,49,Operations,Project Coordinator,12.9,89681,3.5,No,7,15,5,Yes
+EMP-0604,40,Sales,Sales Executive,9.0,88164,1.5,Yes,5,5,5,Yes
+EMP-0605,29,HR,HR Executive,3.5,76198,4.7,No,3,36,5,No
+EMP-0606,58,Engineering,Software Engineer,1.8,37116,5.0,No,6,14,4,No
+EMP-0607,21,Marketing,Content Specialist,0.5,50873,3.6,No,4,16,2,Yes
+EMP-0608,33,Engineering,Data Analyst,5.2,55428,4.2,Yes,3,9,4,No
+EMP-0609,23,HR,HR Executive,1.6,131133,2.2,Yes,3,39,3,Yes
+EMP-0610,21,Operations,Project Coordinator,0.8,88125,2.7,Yes,1,37,3,No
+EMP-0611,45,Finance,Accountant,17.1,71409,1.6,Yes,4,43,3,No
+EMP-0612,39,Engineering,Data Analyst,17.9,100936,1.7,Yes,2,10,4,No
+EMP-0613,53,Engineering,QA Engineer,5.1,100879,3.8,Yes,8,58,3,No
+EMP-0614,26,Marketing,Content Specialist,2.8,130481,1.8,No,6,59,4,No
+EMP-0615,27,Operations,Project Coordinator,0.5,83436,4.2,No,0,34,3,No
+EMP-0616,43,Operations,Project Coordinator,6.2,53476,3.9,No,8,35,5,No
+EMP-0617,35,Operations,Operations Associate,4.0,102386,2.2,Yes,4,14,3,No
+EMP-0618,31,HR,Recruiter,8.7,80193,4.5,No,4,28,3,No
+EMP-0619,51,Engineering,Data Analyst,2.0,52542,3.6,No,3,23,5,Yes
+EMP-0620,46,Operations,Project Coordinator,10.7,90462,2.5,Yes,1,57,2,Yes
+EMP-0621,51,HR,HR Executive,2.1,44809,4.3,Yes,6,42,2,No
+EMP-0622,23,Operations,Project Coordinator,0.5,142804,4.9,No,1,6,5,No
+EMP-0623,53,HR,HR Executive,8.0,67311,3.3,No,0,9,3,No
+EMP-0624,45,HR,Recruiter,15.0,104415,1.7,Yes,0,23,3,No
+EMP-0625,49,Operations,Project Coordinator,0.9,96630,4.2,Yes,2,39,3,No
+EMP-0626,41,Engineering,QA Engineer,4.2,129939,2.6,Yes,5,1,4,No
+EMP-0627,43,Sales,Sales Executive,3.8,120027,1.6,No,0,5,3,No
+EMP-0628,35,Marketing,Content Specialist,4.7,40230,4.5,No,8,9,4,No
+EMP-0629,54,HR,Recruiter,10.2,111360,4.4,No,7,45,5,No
+EMP-0630,38,Sales,Sales Executive,12.0,71215,4.1,No,3,7,3,No
+EMP-0631,46,Sales,Sales Executive,9.8,39800,3.1,No,0,8,4,No
+EMP-0632,52,HR,Recruiter,9.1,102196,1.5,No,1,40,4,No
+EMP-0633,35,Sales,Account Manager,6.1,116094,2.7,Yes,4,18,4,No
+EMP-0634,58,Engineering,Software Engineer,7.1,98021,2.4,Yes,2,44,3,No
+EMP-0635,37,Finance,Financial Analyst,11.4,94041,4.2,No,6,7,5,No
+EMP-0636,53,Marketing,Marketing Analyst,16.6,91553,4.2,Yes,6,20,2,No
+EMP-0637,48,Sales,Sales Executive,7.0,49379,3.9,Yes,3,46,4,No
+EMP-0638,52,Finance,Accountant,10.3,105262,2.3,No,3,46,3,Yes
+EMP-0639,58,Engineering,Software Engineer,6.4,129476,2.2,No,5,12,3,No
+EMP-0640,52,Engineering,Software Engineer,16.6,125916,3.2,No,1,18,2,No
+EMP-0641,46,HR,Recruiter,4.1,93011,2.3,No,5,6,4,No
+EMP-0642,43,Finance,Accountant,4.6,131472,3.4,No,6,23,5,No
+EMP-0643,28,Operations,Operations Associate,6.2,136015,2.0,No,2,45,3,No
+EMP-0644,50,Sales,Account Manager,14.8,54929,2.3,Yes,8,27,4,No
+EMP-0645,31,Marketing,Marketing Analyst,6.4,36381,2.3,No,3,43,5,Yes
+EMP-0646,45,Operations,Operations Associate,18.0,42506,1.8,Yes,2,55,5,No
+EMP-0647,23,Finance,Accountant,1.6,85302,4.2,Yes,1,5,5,No
+EMP-0648,36,Engineering,Data Analyst,3.5,64325,2.2,Yes,1,4,2,No
+EMP-0649,48,Marketing,Content Specialist,4.2,118768,2.3,No,7,19,4,No
+EMP-0650,57,Engineering,Data Analyst,8.2,84768,1.7,No,6,12,3,No
+EMP-0651,55,Sales,Account Manager,15.8,115667,2.4,Yes,1,27,2,No
+EMP-0652,49,Engineering,QA Engineer,16.5,78366,2.6,No,1,20,2,No
+EMP-0653,46,Marketing,Content Specialist,3.3,105678,2.5,Yes,8,59,4,Yes
+EMP-0654,42,HR,HR Executive,6.1,133309,1.5,Yes,0,55,2,No
+EMP-0655,23,Marketing,Content Specialist,2.3,114670,2.5,Yes,3,5,5,No
+EMP-0656,56,Marketing,Content Specialist,0.6,92787,4.0,No,6,51,5,No
+EMP-0657,41,Operations,Project Coordinator,11.0,125762,3.7,Yes,2,31,3,No
+EMP-0658,50,Finance,Accountant,12.1,65652,2.3,Yes,6,26,3,No
+EMP-0659,36,Finance,Financial Analyst,12.7,104093,3.8,Yes,2,5,2,No
+EMP-0660,27,HR,Recruiter,0.8,139146,3.6,No,1,11,5,No
+EMP-0661,58,Finance,Accountant,14.2,129283,4.6,Yes,3,21,4,Yes
+EMP-0662,27,Marketing,Marketing Analyst,1.9,56722,4.8,Yes,2,51,3,Yes
+EMP-0663,21,Engineering,Software Engineer,0.4,107639,3.6,Yes,5,54,2,No
+EMP-0664,57,Operations,Project Coordinator,13.1,116448,2.0,No,7,52,2,No
+EMP-0665,49,Marketing,Content Specialist,8.9,45246,3.4,No,2,48,2,No
+EMP-0666,39,Sales,Account Manager,9.3,48854,2.0,No,7,51,3,No
+EMP-0667,44,Sales,Sales Executive,5.9,75584,4.7,No,5,43,2,No
+EMP-0668,29,Sales,Sales Executive,8.8,122286,3.4,No,1,56,2,No
+EMP-0669,49,Marketing,Marketing Analyst,15.3,56336,3.4,Yes,7,27,4,No
+EMP-0670,51,HR,Recruiter,11.7,88926,1.5,Yes,8,49,2,No
+EMP-0671,33,HR,HR Executive,12.3,115121,4.1,Yes,7,45,2,No
+EMP-0672,50,Finance,Financial Analyst,9.6,36586,5.0,Yes,2,37,2,No
+EMP-0673,35,Finance,Accountant,13.0,65998,3.4,No,6,51,3,No
+EMP-0674,51,Engineering,Software Engineer,0.2,117360,2.6,Yes,4,48,5,No
+EMP-0675,57,HR,Recruiter,7.6,28116,4.0,No,0,18,5,No
+EMP-0676,59,Finance,Accountant,18.0,43139,1.8,No,1,36,4,No
+EMP-0677,39,Marketing,Marketing Analyst,4.2,133313,3.9,No,8,53,3,Yes
+EMP-0678,56,Engineering,QA Engineer,0.4,32729,4.1,No,3,24,5,No
+EMP-0679,37,Marketing,Marketing Analyst,12.8,82021,2.0,Yes,2,54,2,Yes
+EMP-0680,37,Finance,Accountant,15.5,64418,4.7,Yes,4,24,5,No
+EMP-0681,42,Engineering,Data Analyst,15.4,73291,2.9,No,2,3,2,No
+EMP-0682,37,Marketing,Content Specialist,15.7,104311,3.3,Yes,4,12,3,Yes
+EMP-0683,41,Operations,Operations Associate,17.9,65324,1.9,No,4,47,2,No
+EMP-0684,40,Operations,Project Coordinator,12.6,63879,4.8,Yes,5,53,2,No
+EMP-0685,53,Marketing,Marketing Analyst,5.7,71160,4.8,No,8,5,3,No
+EMP-0686,49,Engineering,Data Analyst,10.4,53456,2.3,Yes,7,7,2,No
+EMP-0687,25,Operations,Operations Associate,0.3,107141,4.5,Yes,2,38,5,No
+EMP-0688,45,Marketing,Marketing Analyst,7.1,36740,4.0,Yes,4,2,3,No
+EMP-0689,34,Engineering,QA Engineer,3.5,81977,4.7,No,4,44,3,No
+EMP-0690,45,Engineering,Software Engineer,3.3,125553,4.7,No,2,51,2,No
+EMP-0691,34,Marketing,Content Specialist,4.6,28836,2.2,Yes,5,55,5,Yes
+EMP-0692,24,Sales,Sales Executive,2.4,43344,4.5,Yes,2,33,4,No
+EMP-0693,24,Engineering,QA Engineer,2.0,75207,2.9,Yes,2,44,3,No
+EMP-0694,28,Sales,Sales Executive,2.8,69235,2.3,Yes,5,56,5,No
+EMP-0695,38,Operations,Project Coordinator,17.5,135831,2.2,No,6,24,5,No
+EMP-0696,54,Sales,Account Manager,10.7,129217,4.5,No,0,59,2,No
+EMP-0697,57,Sales,Account Manager,0.6,124780,1.9,No,4,60,3,No
+EMP-0698,32,Marketing,Marketing Analyst,11.3,110552,4.8,No,5,21,4,No
+EMP-0699,50,Engineering,QA Engineer,7.4,144221,2.2,No,0,3,2,Yes
+EMP-0700,22,HR,HR Executive,1.0,71216,4.7,Yes,3,8,5,No
+EMP-0701,25,HR,Recruiter,4.7,58011,4.5,Yes,6,52,4,No
+EMP-0702,57,Finance,Financial Analyst,11.7,77958,4.2,No,5,57,3,No
+EMP-0703,50,Finance,Accountant,7.0,31282,2.2,Yes,2,56,5,No
+EMP-0704,31,Engineering,QA Engineer,5.1,58616,4.5,Yes,2,3,3,No
+EMP-0705,33,Sales,Sales Executive,10.3,139103,3.9,Yes,5,12,5,Yes
+EMP-0706,29,Marketing,Content Specialist,8.0,140955,3.9,Yes,2,4,4,No
+EMP-0707,52,Operations,Project Coordinator,6.3,144400,3.4,Yes,1,1,2,Yes
+EMP-0708,59,HR,HR Executive,17.9,58768,2.0,No,6,35,4,Yes
+EMP-0709,57,Operations,Project Coordinator,3.4,125684,2.8,No,0,15,3,Yes
+EMP-0710,59,Operations,Operations Associate,8.5,124050,2.8,Yes,3,51,2,No
+EMP-0711,45,Finance,Accountant,4.2,54050,1.9,No,2,30,3,No
+EMP-0712,41,HR,Recruiter,8.2,66561,2.9,No,2,20,2,No
+EMP-0713,46,Marketing,Marketing Analyst,16.7,67600,2.8,Yes,2,24,3,No
+EMP-0714,41,HR,HR Executive,5.2,127413,2.8,No,7,60,5,No
+EMP-0715,32,Marketing,Content Specialist,7.3,80768,4.1,Yes,6,29,3,No
+EMP-0716,29,Sales,Account Manager,1.0,106400,3.4,No,3,48,3,Yes
+EMP-0717,50,Operations,Operations Associate,7.2,110010,3.4,No,3,19,2,No
+EMP-0718,54,Marketing,Content Specialist,16.1,102886,5.0,No,0,21,2,No
+EMP-0719,24,Marketing,Marketing Analyst,0.4,51656,3.3,No,8,26,2,No
+EMP-0720,26,Finance,Accountant,0.8,41336,3.5,Yes,2,44,3,No
+EMP-0721,37,Operations,Project Coordinator,3.3,88871,3.7,Yes,3,51,4,Yes
+EMP-0722,41,Sales,Sales Executive,10.5,100454,3.1,Yes,8,40,5,No
+EMP-0723,37,HR,Recruiter,12.8,131747,2.8,No,5,37,5,No
+EMP-0724,39,Finance,Financial Analyst,10.0,127299,2.4,Yes,1,48,3,Yes
+EMP-0725,39,HR,HR Executive,9.1,39920,2.8,Yes,4,47,3,No
+EMP-0726,21,Finance,Financial Analyst,0.2,60966,3.3,No,1,30,2,No
+EMP-0727,28,Finance,Accountant,3.7,62566,2.8,Yes,7,19,3,Yes
+EMP-0728,49,Marketing,Content Specialist,13.7,73313,2.6,Yes,8,41,3,No
+EMP-0729,49,Marketing,Content Specialist,5.9,65577,2.5,Yes,8,49,2,No
+EMP-0730,35,Sales,Sales Executive,11.3,54102,4.9,Yes,7,53,2,No
+EMP-0731,32,Sales,Sales Executive,0.8,111327,4.4,No,3,7,5,No
+EMP-0732,21,Sales,Sales Executive,0.3,84338,2.5,Yes,8,21,3,Yes
+EMP-0733,41,Sales,Account Manager,17.7,127061,4.7,Yes,6,48,3,Yes
+EMP-0734,52,Marketing,Marketing Analyst,12.6,81897,3.9,Yes,7,5,3,No
+EMP-0735,57,Operations,Operations Associate,3.7,37479,3.7,Yes,8,25,3,No
+EMP-0736,53,Sales,Sales Executive,9.3,86431,4.7,Yes,3,7,4,No
+EMP-0737,45,Sales,Account Manager,11.0,47757,1.7,Yes,0,13,2,No
+EMP-0738,54,Finance,Financial Analyst,16.3,52783,3.0,No,3,11,2,No
+EMP-0739,25,Finance,Accountant,3.1,68516,3.1,No,7,60,4,No
+EMP-0740,31,Operations,Project Coordinator,1.7,84950,1.8,No,4,2,4,No
+EMP-0741,35,Sales,Sales Executive,7.2,123656,4.7,Yes,7,19,5,No
+EMP-0742,42,Finance,Accountant,8.3,97790,3.3,No,3,33,4,No
+EMP-0743,23,Operations,Project Coordinator,2.0,130970,3.1,No,3,13,4,No
+EMP-0744,55,HR,Recruiter,0.7,114388,3.8,No,2,50,3,No
+EMP-0745,44,Engineering,Data Analyst,17.0,137197,4.5,No,1,55,5,No
+EMP-0746,24,Finance,Accountant,2.3,110857,1.7,No,0,59,5,No
+EMP-0747,21,Finance,Financial Analyst,1.0,110779,1.8,No,6,18,2,No
+EMP-0748,30,Operations,Operations Associate,4.6,93059,1.7,No,0,49,4,No
+EMP-0749,56,Finance,Financial Analyst,14.6,35303,2.2,Yes,7,1,2,Yes
+EMP-0750,49,HR,Recruiter,14.6,41688,4.1,No,2,59,4,No
+EMP-0751,32,Operations,Project Coordinator,8.3,130032,2.0,Yes,3,3,2,Yes
+EMP-0752,55,Finance,Accountant,4.2,43803,3.0,Yes,4,59,4,No
+EMP-0753,24,Finance,Financial Analyst,2.7,59585,3.6,No,1,40,4,No
+EMP-0754,35,Engineering,Software Engineer,9.0,66368,1.7,Yes,3,58,3,No
+EMP-0755,33,Marketing,Marketing Analyst,9.4,133241,4.8,Yes,0,8,2,No
+EMP-0756,29,HR,HR Executive,3.8,41358,4.9,Yes,2,52,5,No
+EMP-0757,28,Operations,Project Coordinator,4.6,74102,2.6,Yes,1,10,5,No
+EMP-0758,47,Operations,Operations Associate,4.3,51532,3.9,No,7,20,3,No
+EMP-0759,22,HR,Recruiter,1.5,56572,4.3,No,2,51,3,No
+EMP-0760,24,Sales,Account Manager,1.6,98935,4.1,Yes,3,55,3,No
+EMP-0761,35,Operations,Operations Associate,0.2,49251,4.1,Yes,6,17,2,Yes
+EMP-0762,37,Finance,Accountant,2.7,109131,4.1,Yes,3,47,4,No
+EMP-0763,53,Finance,Financial Analyst,4.4,98970,1.7,No,2,54,5,No
+EMP-0764,34,Finance,Financial Analyst,1.4,122987,2.6,No,4,7,2,No
+EMP-0765,44,Engineering,Software Engineer,6.7,130265,4.0,Yes,6,21,2,No
+EMP-0766,46,HR,Recruiter,17.4,93084,2.7,No,5,56,5,No
+EMP-0767,57,Operations,Project Coordinator,13.5,35619,2.9,Yes,1,41,2,No
+EMP-0768,34,HR,HR Executive,2.3,52927,4.2,No,1,34,2,No
+EMP-0769,33,Marketing,Marketing Analyst,4.9,119049,4.7,Yes,4,46,4,No
+EMP-0770,53,Finance,Accountant,16.9,68247,2.9,Yes,7,53,4,No
+EMP-0771,31,Marketing,Content Specialist,5.8,37577,4.1,Yes,5,9,3,No
+EMP-0772,31,Finance,Accountant,7.7,88574,5.0,No,8,56,4,No
+EMP-0773,27,HR,HR Executive,2.8,44795,3.1,Yes,8,3,2,No
+EMP-0774,49,Marketing,Content Specialist,12.4,32515,4.9,Yes,7,51,2,No
+EMP-0775,41,HR,Recruiter,8.0,135760,3.2,No,8,10,5,No
+EMP-0776,35,Finance,Accountant,14.9,91186,2.7,No,0,30,4,No
+EMP-0777,46,Marketing,Marketing Analyst,15.7,93848,3.8,No,2,11,3,No
+EMP-0778,53,Finance,Financial Analyst,1.1,29018,4.2,Yes,3,39,3,Yes
+EMP-0779,30,Finance,Financial Analyst,9.3,144411,2.9,No,1,42,4,No
+EMP-0780,43,Sales,Account Manager,7.8,111728,2.7,No,6,42,2,No
+EMP-0781,26,Marketing,Content Specialist,3.9,83149,2.6,No,0,39,5,No
+EMP-0782,48,Finance,Financial Analyst,6.0,74656,2.7,No,5,27,3,No
+EMP-0783,36,Sales,Account Manager,13.7,99410,1.6,Yes,2,52,2,No
+EMP-0784,38,Finance,Accountant,6.7,79299,1.6,No,2,46,4,No
+EMP-0785,26,Engineering,Data Analyst,4.3,92620,4.4,Yes,8,58,5,Yes
+EMP-0786,42,Sales,Sales Executive,12.7,46515,3.6,Yes,4,51,3,No
+EMP-0787,45,Finance,Financial Analyst,1.0,53615,2.0,No,4,30,2,Yes
+EMP-0788,32,Operations,Operations Associate,8.4,101355,3.9,Yes,4,36,2,Yes
+EMP-0789,35,Marketing,Content Specialist,13.4,68130,3.9,No,5,16,3,No
+EMP-0790,48,HR,HR Executive,1.3,138721,2.9,No,3,37,2,Yes
+EMP-0791,55,Operations,Project Coordinator,3.7,140826,2.2,Yes,4,37,5,No
+EMP-0792,28,Operations,Project Coordinator,0.5,86002,4.9,No,3,18,5,No
+EMP-0793,24,Operations,Project Coordinator,1.0,52754,3.0,No,1,28,2,No
+EMP-0794,35,HR,HR Executive,10.2,37693,4.1,No,0,6,2,Yes
+EMP-0795,23,HR,HR Executive,2.5,143880,3.2,No,2,49,3,No
+EMP-0796,39,Sales,Sales Executive,3.2,45864,4.7,No,5,17,5,No
+EMP-0797,39,Sales,Sales Executive,1.2,94726,3.9,No,2,60,4,No
+EMP-0798,23,HR,Recruiter,1.2,122441,3.0,No,3,51,4,No
+EMP-0799,58,Engineering,Data Analyst,9.4,118259,4.0,No,0,56,3,No
+EMP-0800,29,Operations,Project Coordinator,4.7,90724,1.7,No,3,41,5,No
