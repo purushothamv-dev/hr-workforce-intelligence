@@ -1,5 +1,5 @@
 
-# Project 008 — HR Workforce Intelligence
+#  HR Workforce Intelligence
 
 An interactive workforce analytics application that explores employee composition, salary patterns, job satisfaction and attrition trends. It includes a baseline machine-learning model for educational analysis.
 
