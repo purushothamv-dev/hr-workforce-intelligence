@@ -36,4 +36,4 @@ pytest -q
 This dataset is synthetic and the model is a learning demonstration. Attrition predictions can encode bias and must never be used as the sole basis for employment, promotion, termination or other decisions affecting people. Real deployment would require lawful data handling, privacy controls, fairness assessment, job-related validation and human oversight.
 
 ## Suggested repository
-`008-hr-workforce-intelligence`
+`hr-workforce-intelligence`
